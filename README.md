@@ -9,3 +9,5 @@ Este proyecto está dedicado al aprendizaje y aplicación de herramientas inform
 * **Autora:** Ylenia Lonero
 * **Correo electrónico:** ylenia.lonero@alum.uca.es
 * **Fecha:** 9 de diciembre de 2026
+* **Institución:** Universidad de Cadiz
+* **Campus:** Jerez de la Frontera 
