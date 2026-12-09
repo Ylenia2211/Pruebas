@@ -21,10 +21,11 @@
         .container {
             max-width: 750px;
             width: 100%;
-            background: rgba(0, 0, 0, 0.2);
+            background: rgba(0, 0, 0, 0.22);
             padding: 35px;
-            border-radius: 12px;
+            border-radius: 14px;
             border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
         }
         h1 {
             font-size: 2.4em;
@@ -49,29 +50,40 @@
             color: #ffffff;
             text-decoration: underline;
         }
-        .uca-image-link {
-            display: block;
-            margin-top: 25px;
+        .uca-card-wrapper {
+            margin-top: 32px;
             text-align: center;
-            text-decoration: none;
         }
-        .uca-image-link img {
+        .uca-photo-card {
+            display: inline-block;
             width: 100%;
-            max-height: 280px;
+            max-width: 480px;
+            background-color: #ffffff;
+            color: #a51c24;
+            border-radius: 14px;
+            overflow: hidden;
+            text-decoration: none;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .uca-photo-card:hover {
+            transform: translateY(-4px) scale(1.01);
+            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.4);
+        }
+        .uca-photo-card img {
+            width: 100%;
+            height: 220px;
             object-fit: cover;
-            border-radius: 10px;
-            border: 2px solid #ffffff;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-        .uca-image-link img:hover {
-            transform: scale(1.02);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
-        }
-        .caption {
             display: block;
-            margin-top: 8px;
-            font-size: 0.9em;
-            color: rgba(255, 255, 255, 0.9);
+        }
+        .uca-photo-caption {
+            padding: 12px 16px;
+            font-weight: 700;
+            font-size: 0.95em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
         }
     </style>
 </head>
@@ -90,10 +102,14 @@
             <li><strong>Campus:</strong> Jerez de la Frontera</li>
         </ul>
 
-        <a class="uca-image-link" href="https://www.uca.es/" target="_blank" rel="noopener noreferrer">
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jerez_Campus_03.jpg" alt="Campus de Jerez - Universidad de Cádiz">
-            <span class="caption">Haz clic en la imagen para ir a la web oficial de la Universidad de Cádiz (UCA)</span>
-        </a>
+        <div class="uca-card-wrapper">
+            <a class="uca-photo-card" href="https://www.uca.es/" target="_blank" rel="noopener noreferrer" title="Ir a la web oficial de la Universidad de Cádiz">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Facultad_de_Medicina,_Universidad_de_C%C3%A1diz,_Espa%C3%B1a.jpg" alt="Edificio histórico de la Universidad de Cádiz (UCA)">
+                <div class="uca-photo-caption">
+                    <span>Universidad de Cádiz (UCA) — Visitar web oficial &rarr;</span>
+                </div>
+            </a>
+        </div>
     </div>
 </body>
 </html>
